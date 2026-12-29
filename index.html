@@ -3,55 +3,141 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yumulu Destek</title>
-<meta name="description" content="Yumulu bebek uyku sesleri uygulaması için yardım ve iletişim.">
-<link rel="icon" href="yumulu.png">
-<style>
-:root { color-scheme: dark; }
-* { box-sizing: border-box; }
-body { margin: 0; background: linear-gradient(#1D2350, #0F1330 480px) no-repeat #0F1330;
-  color: #C6CAE4; font: 17px/1.6 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
-main { max-width: 640px; margin: 0 auto; padding: 40px 22px 56px; }
-header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
-header img { width: 72px; height: 72px; border-radius: 17px; }
-h1 { margin: 0; color: #fff; font-size: 28px; line-height: 1.2; }
-h2 { margin: 32px 0 6px; color: #fff; font-size: 19px; line-height: 1.35; }
-p, ul { margin: 0 0 12px; }
-ul { padding: 0; list-style: none; }
-li { margin-bottom: 8px; }
-b { color: #fff; font-weight: 600; }
-a { color: #F1E6C8; text-underline-offset: 3px; overflow-wrap: anywhere; }
-.lead { color: #F1E6C8; font-size: 18px; }
-.card { margin: 0 0 8px; padding: 18px 20px; border-radius: 22px; background: #3E4279;
-  outline: 1.5px dashed #A9ADDC; outline-offset: -7px; }
-.card p { margin: 0 0 6px; color: #fff; }
-.card p:last-child { margin: 0; }
-.card a { font-size: 19px; font-weight: 600; }
-footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid #555A94; font-size: 15px; }
-</style>
+<title>Yumulu: Bebek Uyku ve Takip</title>
+<meta name="description" content="Uyku sesleri, kısa masallar, bebek günlüğü ve aşı takvimi aynı iPhone uygulamasında. Reklam yok, hesap yok, internetsiz çalışır.">
+<link rel="canonical" href="https://yumuluapp.github.io/">
+<meta name="theme-color" content="#262d6b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Yumulu">
+<meta property="og:title" content="Yumulu: Bebek Uyku ve Takip">
+<meta property="og:description" content="Uyku sesleri, kısa masallar, bebek günlüğü ve aşı takvimi aynı iPhone uygulamasında. Reklam yok, hesap yok, internetsiz çalışır.">
+<meta property="og:url" content="https://yumuluapp.github.io/">
+<meta property="og:image" content="https://yumuluapp.github.io/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gözleri yumuk ay ve küçük yıldız, yanında Yumulu yazısı">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="ikon.png" type="image/png">
+<link rel="apple-touch-icon" href="ikon.png">
+<link rel="preload" href="yazi/nunito-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
 </head>
 <body>
-<main>
-<header><img src="yumulu.png" alt="" width="72" height="72"><h1>Yumulu Destek</h1></header>
-<p class="lead">Sorunuz mu var, bir şey mi çalışmıyor? Yazın, yardımcı olalım.</p>
-<div class="card"><p><a href="mailto:yumuludestek@gmail.com">yumuludestek@gmail.com</a></p><p>iPhone modelinizi ve ne olduğunu kısaca yazarsanız daha çabuk çözeriz.</p></div>
-<h2>Ses duyulmuyor</h2>
-<p>Telefonun yanındaki düğmelerle sesi biraz açın. Telefonunuz bir kulaklığa ya da hoparlöre bağlıysa ses oradan çıkar. Telefonun sessizde olması çalmaya engel değildir.</p>
-<h2>Ses bir süre sonra kendiliğinden susuyor</h2>
-<p>Süre seçiliyse ses, süre bitince yavaşça kısılıp susar. Siz durdurana kadar çalması için “Bütün gece”yi seçin.</p>
-<h2>Biri ararsa ne olur?</h2>
-<p>Arama sırasında ses durur, görüşme bitince sürer. Bebeğiniz zil sesiyle uyanmasın diye Rahatsız Etme modunu açabilirsiniz.</p>
-<h2>Sesimi kaydedemiyorum</h2>
-<p>iPhone ayarlarında Yumulu’yu bulun, Mikrofon iznini açın. Sonra yeniden deneyin.</p>
-<h2>Beslenme hatırlatması gelmiyor</h2>
-<p>iPhone ayarlarında Yumulu’nun bildirim izninin açık olduğuna bakın. Rahatsız Etme modu açıkken hatırlatma ses çıkarmayabilir. Hatırlatma yalnızca kolaylık içindir, bebeğiniz acıktığında saati beklemeyin.</p>
-<h2>Bir günlük kaydını nasıl düzeltir ya da silerim?</h2>
-<p>Günlük sekmesinde Beslenme, Uyku ya da Kaka bölümünü açıp kayda dokunun. Düzeltebilir ya da silebilirsiniz.</p>
-<h2>Uygulamayı silersem kayıtlarım ne olur?</h2>
-<p>Kayıtlarınız telefonunuzda durur, uygulamayla birlikte silinir. Telefonunuzun yedeği yoksa geri getirilemez, bizde kopyası bulunmaz.</p>
-<h2>Sağlıkla ilgili sorular</h2>
-<p>Yumulu tıbbi bir uygulama değildir. Bebeğinizin uykusu, beslenmesi ya da sağlığıyla ilgili sorularınız için doktorunuza danışın.</p>
-<footer><a href="gizlilik.html">Gizlilik politikası</a></footer>
+<header class="gece">
+<svg class="parlti" aria-hidden="true" focusable="false"><svg x="95%" y="76%" overflow="visible"><path d="M0-10Q2.2-2.2 10 0Q2.2 2.2 0 10Q-2.2 2.2-10 0Q-2.2-2.2 0-10Z" transform="scale(0.8)" opacity=".55"/></svg><svg x="3.5%" y="62%" overflow="visible"><path d="M0-10Q2.2-2.2 10 0Q2.2 2.2 0 10Q-2.2 2.2-10 0Q-2.2-2.2 0-10Z" transform="scale(0.8)" opacity=".55"/></svg><svg x="97%" y="65%" overflow="visible"><path d="M0-10Q2.2-2.2 10 0Q2.2 2.2 0 10Q-2.2 2.2-10 0Q-2.2-2.2 0-10Z" transform="scale(0.9)" opacity=".55"/></svg><svg x="62%" y="5%" overflow="visible"><path d="M0-10Q2.2-2.2 10 0Q2.2 2.2 0 10Q-2.2 2.2-10 0Q-2.2-2.2 0-10Z" transform="scale(0.6)" opacity=".55"/></svg><svg x="5%" y="86%" overflow="visible"><path d="M0-10Q2.2-2.2 10 0Q2.2 2.2 0 10Q-2.2 2.2-10 0Q-2.2-2.2 0-10Z" transform="scale(0.5)" opacity=".55"/></svg></svg>
+<div class="ust"><a class="marka" href="./"><svg viewBox="130 124 720 720" aria-hidden="true" focusable="false"><path d="M520.3 135.3A350 350 0 1 0 832.5 556.1A262 262 0 0 1 520.3 135.3Z" fill="#EBDDB6"/><ellipse cx="300" cy="592" rx="43" ry="28" fill="#D98C7F" opacity=".45"/><path d="M699.0 243.1L725.3 307.3L790.4 331.2L737.4 376.0L734.7 445.4L675.7 408.8L609.0 427.7L625.5 360.3L586.9 302.7L656.1 297.6Z" fill="#D9BE78" stroke="#D9BE78" stroke-width="34.5" stroke-linejoin="round"/><path d="M232 490Q290 556 348 490" fill="none" stroke="#2A2748" stroke-width="27" stroke-linecap="round"/><path d="M636 346Q657 370 678 346" fill="none" stroke="#2A2748" stroke-width="14" stroke-linecap="round"/><path d="M696 353Q717 377 738 353" fill="none" stroke="#2A2748" stroke-width="14" stroke-linecap="round"/><path d="M390 614Q424 648 458 614" fill="none" stroke="#2A2748" stroke-width="21" stroke-linecap="round"/><path d="M672 384Q685 398 698 384" fill="none" stroke="#2A2748" stroke-width="11" stroke-linecap="round"/></svg>Yumulu</a><nav aria-label="Üst menü"><a href="#destek">Destek</a></nav></div>
+<div class="kapak">
+<div>
+<h1>Bebekli geceler için Yumulu</h1>
+<p class="ne">Uyku sesleri, kısa masallar, bebek günlüğü ve aşı takvimi aynı iPhone uygulamasında.</p>
+<div class="durum"><p class="yakinda"><span>Yakında App Store’da</span></p>
+<a class="dugme haber" href="https://www.instagram.com/yumulubaby/"><span>Çıkınca haberiniz olsun</span> <small>Instagram’da takip edin</small></a></div>
+</div>
+<div class="ay"><input class="gizli" type="checkbox" id="uyut" autocomplete="off"><label for="uyut"><svg viewBox="130 124 720 720" aria-hidden="true" focusable="false"><defs><radialGradient id="ay" cx="406" cy="358" r="560" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F6EBCD"/><stop offset="1" stop-color="#D0BB8C"/></radialGradient><radialGradient id="isik"><stop offset="0" stop-color="#E9D9AE" stop-opacity=".34"/><stop offset="1" stop-color="#E9D9AE" stop-opacity="0"/></radialGradient></defs><circle class="isik" cx="490" cy="484" r="630" fill="url(#isik)"/><g class="govde"><path d="M520.3 135.3A350 350 0 1 0 832.5 556.1A262 262 0 0 1 520.3 135.3Z" fill="url(#ay)"/><ellipse cx="300" cy="592" rx="43" ry="28" fill="#D98C7F" opacity=".45"/><path d="M699.0 243.1L725.3 307.3L790.4 331.2L737.4 376.0L734.7 445.4L675.7 408.8L609.0 427.7L625.5 360.3L586.9 302.7L656.1 297.6Z" fill="#D9BE78" stroke="#D9BE78" stroke-width="34.5" stroke-linejoin="round"/><g class="acik-goz"><circle cx="290" cy="500" r="36" fill="#2A2748"/><circle cx="301.52" cy="487.04" r="10.799999999999999" fill="#F7EFD9"/></g><g class="acik-goz"><circle cx="657" cy="350" r="14" fill="#2A2748"/><circle cx="661.48" cy="344.96" r="4.2" fill="#F7EFD9"/></g><g class="acik-goz"><circle cx="717" cy="356" r="14" fill="#2A2748"/><circle cx="721.48" cy="350.96" r="4.2" fill="#F7EFD9"/></g><g class="yumuk-goz"><path d="M232 490Q290 556 348 490" fill="none" stroke="#2A2748" stroke-width="27" stroke-linecap="round"/><path d="M636 346Q657 370 678 346" fill="none" stroke="#2A2748" stroke-width="14" stroke-linecap="round"/><path d="M696 353Q717 377 738 353" fill="none" stroke="#2A2748" stroke-width="14" stroke-linecap="round"/></g><path d="M390 614Q424 648 458 614" fill="none" stroke="#2A2748" stroke-width="21" stroke-linecap="round"/><path d="M672 384Q685 398 698 384" fill="none" stroke="#2A2748" stroke-width="11" stroke-linecap="round"/></g></svg><span class="gizli">Ay uyusun</span></label></div>
+</div>
+<div class="dalga"><svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 74C240 6 470 14 720 46S1200 74 1440 40V121H0Z" fill="#6469A8"/><path d="M0 74C240 6 470 14 720 46S1200 74 1440 40V121H0Z" transform="translate(0 40)" fill="#2E3262"/><path class="ip" d="M0 74C240 6 470 14 720 46S1200 74 1440 40" transform="translate(0 20)"/></svg></div>
+<p class="ipucu"><span>Aya dokunun, gözlerini yumsun.</span><span>İyi geceler. Uygulamada ses de şimdi başlar.</span></p>
+</header>
+
+<main class="yorgan">
+<section class="yama sesler" id="sesler"><svg class="dikis" aria-hidden="true" focusable="false"><rect width="100%" height="100%" rx="24"/></svg>
+<div>
+<h2>Altı uyku sesi</h2>
+<p>Yağmur mu, dalga mı? Pış pış, şömine, beyaz ve kahverengi gürültü de var.</p>
+<p>15, 30, 60 dakika ya da bütün gece çalar. Süre dolarken ses birden kesilmez, yavaşça kısılır. Ekran kilitliyken de çalar.</p>
+</div>
+<div class="ekran"><img src="gorsel/sesler.webp" width="1040" height="1073" alt="Yumulu’nun sesler ekranı. Dalga sesi seçili, 60 dakikaya ayarlı. Altı ses düğmesi, Kendi sesim düğmesi ve süre seçenekleri görünüyor." loading="lazy" decoding="async"></div>
+</section>
+
+<section class="yama kendi" id="kendi-sesiniz"><svg class="dikis" aria-hidden="true" focusable="false"><rect width="100%" height="100%" rx="24"/></svg>
+<h2>Bir de kendi sesiniz</h2>
+<p>Pış pışınızı ya da ninninizi kaydedin, tekrar tekrar çalsın. Bir masalı da siz okuyup saklayın, yorgun olduğunuz gecelerde yine sizden dinlesin.</p>
+<svg class="iplik-ses" viewBox="0 0 330 80" aria-hidden="true" focusable="false"><path d="M11 35v10M25 31v18M39 23v34M53 29v22M67 16v48M81 9v62M95 20v40M109 5v70M123 13v54M137 25v30M151 11v58M165 3v74M179 17v46M193 27v26M207 19v42M221 8v64M235 15v50M249 26v28M263 21v38M277 30v20M291 25v30M305 32v16M319 35v10"/></svg>
+<figure>
+<div class="ekran"><img src="gorsel/kendi-kaydiniz.webp" width="1040" height="293" alt="Sesler ekranında çalan kayıt: Kendi sesim, kalan süre 29.58" loading="lazy" decoding="async"></div>
+<figcaption>Kaydınız uygulamada böyle çalar.</figcaption>
+</figure>
+</section>
+
+<section class="yama masallar" id="masallar"><svg class="dikis" aria-hidden="true" focusable="false"><rect width="100%" height="100%" rx="24"/></svg>
+<div class="giris">
+<h2>Yirmi kısa masal</h2>
+<p>Okuyun ya da dinletin. Okuma ekranı loştur, karanlık odada gözünüzü yormaz.</p>
+</div>
+<div class="sayfa"><svg class="su" aria-hidden="true" focusable="false"><svg x="50%" overflow="visible"><g class="kayik"><g transform="translate(0 78) scale(1.7) translate(-40 -52)"><path d="M40 12L58 44.5H22Z" fill="#FFFDF8"/><path d="M40 12V44.5H22Z" fill="#CFCDDF"/><path d="M14 42L28 47H52L66 42L56 59H24Z" fill="#FFFAF0"/><path d="M14 42L28 47H52L66 42" fill="none" stroke="#C9C1BC" stroke-width="1"/><path d="M32 51.5q2.6 3 5.2 0M43 51.5q2.6 3 5.2 0M38.6 54.6q1.5 1.6 3 0" fill="none" stroke="#2A2748" stroke-width="1.5" stroke-linecap="round"/></g></g><path d="M-700 88q25 -14 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0V112H-700Z" fill="#3D5C9E"/><path d="M-700 100q25 12 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0V112H-700Z" fill="#171B45"/></svg></svg>
+<h3>Kâğıttan Kayık</h3>
+<p>Bir varmış, bir yokmuş. Beyaz kâğıttan yapılmış küçük bir kayık varmış. Bir akşam onu usulca dereye bırakmışlar.</p>
+<p>Dere kayığı sırtına almış. “Acele etme,” demiş. “Ben seni götürürüm.” Kayık sallanmış. Bir sağa, bir sola…</p>
+</div>
+<div class="baska">
+<h3>Devamı ve başkaları uygulamada</h3>
+<ul>
+<li><img src="gorsel/bulut.webp" width="180" height="180" alt="" loading="lazy" decoding="async">Uykusunu Arayan Bulut</li>
+<li><img src="gorsel/ates-bocegi.webp" width="180" height="180" alt="" loading="lazy" decoding="async">Işığını Kısan Ateş Böceği</li>
+<li><img src="gorsel/kirpi.webp" width="180" height="180" alt="" loading="lazy" decoding="async">Minik Kirpinin İyi Geceleri</li>
+</ul>
+</div>
+</section>
+
+<section class="yama gunluk" id="gunluk"><svg class="dikis" aria-hidden="true" focusable="false"><rect width="100%" height="100%" rx="24"/></svg>
+<h2>En son ne zaman beslendi?</h2>
+<p>Cevabı bebek günlüğünün en üstünde. Uyku ve kaka kayıtları da burada.</p>
+<p>Uyuyunca ve uyanınca dokunun, bugün kaç saat uyuduğunu görün.</p>
+<p>İsterseniz 2 ile 4 saat arasında beslenme hatırlatması kurun.</p>
+<div class="parcalar">
+<img src="gorsel/son-beslenme.webp" width="1000" height="246" alt="Günlük ekranından: Son beslenme 1 saat 12 dakika önce" loading="lazy" decoding="async" class="son">
+<img src="gorsel/gunluk-sekmeler.webp" width="1000" height="128" alt="Günlüğün üç bölümü: Beslenme, Uyku, Kaka" loading="lazy" decoding="async">
+<img src="gorsel/gunluk-biberon.webp" width="1000" height="123" alt="Günlükten bir kayıt: Biberon, 120 ml, saat 18.01" loading="lazy" decoding="async">
+</div>
+</section>
+
+<section class="yama asi" id="asi-takvimi"><svg class="dikis" aria-hidden="true" focusable="false"><rect width="100%" height="100%" rx="24"/></svg>
+<h2>Aşı günü aklınızda</h2>
+<p>Doğum tarihini girin, Sağlık Bakanlığı takvimine göre yaklaşık tarihler hazırlansın. Kesin günü aile hekiminiz belirler.</p>
+<p>Hekiminizin verdiği günü kaydedin. Telefonunuz bir gün önce ve o sabah haber versin.</p>
+<figure>
+<div class="ekran"><img src="gorsel/asi-takvimi.webp" width="1040" height="613" alt="Aşı takvimi ekranı. 10 Ocak 2027 civarı, 2. ay: Verem (BCG), KPA, altılı karma. 10 Mart 2027 civarı, 4. ay: KPA, altılı karma." loading="lazy" decoding="async"></div>
+<figcaption>Örnek: 1 ay 14 günlük Defne’nin takvimi.</figcaption>
+</figure>
+</section>
+
+<div class="etiketler">
+<section class="kurdele" id="gizlilik"><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 2l10 10M12 2L2 12"/></svg><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 2l10 10M12 2L2 12"/></svg>
+<h2>Kayıtlarınız sizde kalır</h2>
+<ul>
+<li>Bize hiçbir kayıt gönderilmez</li>
+<li>Reklam yok</li>
+<li>Hesap yok</li>
+<li>İnternetsiz çalışır</li>
+</ul>
+<a href="gizlilik.html">Gizlilik politikası</a>
+</section>
+<section class="kurdele" id="guvenli-kullanim"><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 2l10 10M12 2L2 12"/></svg><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 2l10 10M12 2L2 12"/></svg>
+<h2>Güvenli kullanım</h2>
+<p>Telefonu beşiğin içine koymayın, bebeğinizden en az 2 metre uzakta tutun.</p>
+<p>Sesi, yanında rahatça konuşabileceğiniz kadar kısık açın.</p>
+<p>Yumulu tıbbi bir uygulama ya da Sağlık Bakanlığı uygulaması değildir. Bebeğinizin uykusu, beslenmesi ya da sağlığıyla ilgili sorularınız için doktorunuza danışın.</p>
+</section>
+</div>
+
+<section class="yama destek" id="destek"><svg class="dikis" aria-hidden="true" focusable="false"><rect width="100%" height="100%" rx="24"/></svg>
+<div>
+<h2>Destek</h2>
+<p>Sorunuz mu var, bir şey mi çalışmıyor? Yazın, yardımcı olalım.</p>
+<a class="posta" href="mailto:yumuludestek@gmail.com">yumuludestek@gmail.com</a><br>
+<a class="baglanti" href="destek.html">Sık sorulan sorular</a>
+</div>
+<div class="sosyal">
+<h3>Instagram ve TikTok’ta @yumulubaby</h3>
+<div><a class="baglanti" href="https://www.instagram.com/yumulubaby/">Instagram</a><a class="baglanti" href="https://www.tiktok.com/@yumulubaby">TikTok</a></div>
+</div>
+</section>
 </main>
+
+<footer class="alt">
+<div class="son-durum">Yumulu yakında App Store’da.</div>
+<nav aria-label="Alt menü"><a href="destek.html">Sık sorulan sorular</a><a href="gizlilik.html">Gizlilik politikası</a></nav>
+</footer>
 </body>
 </html>
